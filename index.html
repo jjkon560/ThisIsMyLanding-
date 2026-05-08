@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visarut Wongkamin | Logistics Portfolio</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;700&family=Montserrat:wght@800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-dark: #0a0a0a;
+            --accent-color: #00f2ff; /* Neon Cyan */
+            --text-light: #ffffff;
+            --card-bg: #161616;
+        }
+
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Kanit', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* Hero Section - ใหม่: จัดวางชิดซ้าย */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 0 10%;
+            background: linear-gradient(to right, rgba(0,0,0,0.9) 30%, rgba(0,0,0,0.2)), 
+                        url('https://images.unsplash.com/photo-1494412574358-a1c251c8553b?auto=format&fit=crop&q=80&w=2000'); /* รูปท่าเรือตอนกลางคืน */
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero-content {
+            max-width: 700px;
+            text-align: left;
+        }
+
+        .hero-content h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 4rem;
+            margin: 0;
+            text-transform: uppercase;
+            line-height: 1.1;
+            color: var(--accent-color);
+        }
+
+        .student-info {
+            font-size: 1.4rem;
+            margin: 20px 0;
+            border-left: 4px solid var(--accent-color);
+            padding-left: 20px;
+        }
+
+        /* Layout สลับฝั่ง (Zig-Zag) */
+        section {
+            padding: 100px 10%;
+        }
+
+        .row {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            margin-bottom: 80px;
+        }
+
+        .row.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .text-col { flex: 1; }
+        .img-col { 
+            flex: 1; 
+            position: relative;
+        }
+
+        .img-col img {
+            width: 100%;
+            border-radius: 0 50px 0 50px; /* ทรงเหลี่ยมตัดโค้ง */
+            filter: grayscale(30%) contrast(110%);
+            transition: 0.5s;
+        }
+
+        .img-col:hover img {
+            filter: grayscale(0%);
+            transform: scale(1.02);
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 25px;
+            color: var(--accent-color);
+        }
+
+        /* Skill Cards แบบแนวนอน */
+        .skill-item {
+            background: var(--card-bg);
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            border: 1px solid #333;
+        }
+
+        .skill-item i { color: var(--accent-color); font-size: 1.5rem; }
+
+        /* Footer Quote */
+        .final-panel {
+            text-align: center;
+            padding: 150px 20px;
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)),
+                        url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=2000'); /* รูป AI/Tech */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .quote {
+            font-size: 2.2rem;
+            font-weight: 700;
+            max-width: 900px;
+            margin: 0 auto;
+            color: var(--accent-color);
+            text-shadow: 0 0 15px rgba(0,242,255,0.5);
+        }
+
+        footer {
+            padding: 30px;
+            text-align: center;
+            background: #000;
+            font-size: 0.8rem;
+            color: #555;
+        }
+
+        @media (max-width: 992px) {
+            .row, .row.reverse { flex-direction: column; text-align: center; }
+            .hero-content h1 { font-size: 3rem; }
+            .hero { padding: 0 5%; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- SECTION 1: HERO -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>VISARUT<br>WONGKAMIN</h1>
+            <div class="student-info">
+                <p><strong>รหัสนักศึกษา:</strong> 665100820</p>
+                <p>นักศึกษาวิชาโลจิสติกส์</p>
+            </div>
+            <a href="#start" style="display:inline-block; padding: 15px 40px; background: var(--accent-color); color: black; text-decoration: none; font-weight: bold; border-radius: 5px;">VIEW PORTFOLIO</a>
+        </div>
+    </header>
+
+    <!-- SECTION 2: ABOUT (Image Right) -->
+    <section id="start">
+        <div class="row">
+            <div class="text-col">
+                <h2>Vision & Goals</h2>
+                <p>มุ่งเน้นการเรียนรู้ระบบการจัดการคลังสินค้าและซัพพลายเชนยุคใหม่ ด้วยการประยุกต์ใช้ทักษะด้านวิเคราะห์ข้อมูลเพื่อสร้างผลลัพธ์ที่แม่นยำและรวดเร็วที่สุดในอุตสาหกรรมขนส่ง</p>
+            </div>
+            <div class="img-col">
+                <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&q=80&w=800" alt="Warehouse Tech">
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: SKILLS (Image Left) -->
+    <section style="background-color: #0f0f0f;">
+        <div class="row reverse">
+            <div class="text-col">
+                <h2>Key Expertise</h2>
+                <div class="skill-item">
+                    <i class="fas fa-truck-fast"></i>
+                    <div><strong>Fleet Management:</strong> การบริหารจัดการยานพาหนะและการจัดเส้นทาง</div>
+                </div>
+                <div class="skill-item">
+                    <i class="fas fa-boxes-stacked"></i>
+                    <div><strong>Inventory Control:</strong> การวางแผนและควบคุมสต็อกสินค้าอัจฉริยะ</div>
+                </div>
+            </div>
+            <div class="img-col">
+                <img src="https://images.unsplash.com/photo-1566576721346-d4a3b4eaad55?auto=format&fit=crop&q=80&w=800" alt="Supply Chain">
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: FINAL QUOTE -->
+    <div class="final-panel">
+        <div class="quote">
+            " ขับเคลื่อนอนาคตโลจิสติกส์ ด้วยความแม่นยำและเทคโนโลยีที่ไร้ขีดจำกัด "
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 VISARUT WONGKAMIN | 665100820. Built for Excellence.</p>
+    </footer>
+
+</body>
+</html>
